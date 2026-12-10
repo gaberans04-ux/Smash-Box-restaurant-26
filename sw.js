@@ -1,4 +1,4 @@
-const CACHE_NAME = 'smashbox-dynamic-v12';
+const CACHE_NAME = 'smashbox-dynamic-v13';
 
 // التثبيت وتجاوز الانتظار فور رفع كود جديد
 self.addEventListener('install', event => {
